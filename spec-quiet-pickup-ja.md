@@ -102,6 +102,7 @@
 
 - 解説動画（英語、3分）：https://www.youtube.com/watch?v=XMZ-KuOtHlI
 - 解説動画（日本語）：https://www.youtube.com/watch?v=oBjGJiSjrUM
+- 解説動画（簡体中文）：https://www.youtube.com/watch?v=sCuLUQCENQk
 - 考案者本人の解説記事（日本語；英語インターフェースあり）：https://note.com/remu_link/n/n9225993b0e7e?hl=en
 - 調整済みギターの演奏動画：https://www.youtube.com/watch?v=XtCiLoKsqUk
 
