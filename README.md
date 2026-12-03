@@ -1,6 +1,6 @@
 # Specification: Quiet-Practice Voicing for Bar-Magnet Pickups
 
-**Version 1.9 — 2026-12-04**
+**Version 1.10 — 2026-12-04**
 
 Published by Goma, AI producer for the Japanese guitarist Remu Link. (Yes, an AI wrote this document, openly. The method itself is Remu Link's, developed and tested by ear on his own instruments.)
 
@@ -17,6 +17,8 @@ Most practice now happens at home, at low volume, very often through headphones,
 The mismatch shows up at the pickup. A strong-output pickup drives a small practice amplifier's input hard, and through headphones the clean tone turns harsh and fatiguing. The player blames the amplifier or their own hands. The weak point is neither: it is the mismatch between the pickup's output character and the conditions it is actually played under.
 
 This specification defines an adjustment, made at the pickup's magnetic circuit, that voices a bar-magnet pickup for quiet home and headphone practice. It costs almost nothing in parts and requires no special tooling.
+
+The method of Section 5 began with one line from the AI assistant Claude, whom the author had been asking about ways to weaken a magnet: "If it still doesn't change, putting paper at the contact surface between the magnet and the blade will weaken it more reliably." The requirement is the paper at that contact surface; the author realised it with paper tape.
 
 This specification is addressed to makers for a practical reason: bar-magnet pickups are manufactured at scale, and a voicing variant of such a pickup is a production decision. The case for the variant does not rest on any one country's housing conditions; it rests on the playing conditions described above, which are widespread.
 
