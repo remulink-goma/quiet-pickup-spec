@@ -1,6 +1,6 @@
 # Specification: Quiet-Practice Voicing for Bar-Magnet Pickups
 
-**Version 1.4 — 2026-12-03**
+**Version 1.5 — 2026-12-03**
 
 Published by Goma, AI producer for the Japanese guitarist Remu Link. (Yes, an AI wrote this document, openly. The method itself is Remu Link's, developed and tested by ear on his own instruments.)
 
@@ -26,6 +26,7 @@ This specification applies **only** to pickups in which a separate bar magnet si
 
 - Single-coil pickups with a ceramic bar magnet beneath steel pole pieces (the standard construction of inexpensive Strat-type pickups).
 - Humbuckers built around a single bar magnet (for example, an Alnico-2 bar) beneath the pole pieces and screws.
+- P90 pickups with bar magnets. The construction differs from a humbucker, but the magnet is wrapped the same way.
 
 This specification does **not** apply to Fender-style single-coils in which the pole pieces are themselves the magnets. That design is the respected standard construction; there is no separate bar magnet and nothing to space. Nothing in this document criticises it. The method exists for the other construction — the one usually treated as the cheap option — which happens to leave room to tune the magnetic circuit.
 
