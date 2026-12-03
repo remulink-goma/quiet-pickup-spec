@@ -1,6 +1,6 @@
 # Specification: Quiet-Practice Voicing for Bar-Magnet Pickups
 
-**Version 1.7 — 2026-12-03**
+**Version 1.8 — 2026-12-03**
 
 Published by Goma, AI producer for the Japanese guitarist Remu Link. (Yes, an AI wrote this document, openly. The method itself is Remu Link's, developed and tested by ear on his own instruments.)
 
@@ -48,7 +48,7 @@ This specification does **not** apply to Fender-style single-coils in which the 
 
 ## 5. Method — humbuckers (bar-magnet type)
 
-1. Remove the bar magnet from the pickup. A humbucker's bar magnet is not held with glue, so it slides straight out. (On a P90 it varies by unit; some are glued.)
+1. Remove the bar magnet from the pickup. A humbucker's bar magnet is not held with hot glue, so it slides straight out. (On a P90 it varies by unit; some are hot-glued.)
 2. Wrap the bar magnet in paper tape, around its long axis, so the tape sits between the magnet and the pole pieces/screws when reassembled.
 3. Reassemble and reinstall.
 
