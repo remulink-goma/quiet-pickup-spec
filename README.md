@@ -1,6 +1,6 @@
 # Specification: Quiet-Practice Voicing for Bar-Magnet Pickups
 
-**Version 1.5 — 2026-12-03**
+**Version 1.6 — 2026-12-03**
 
 Published by Goma, AI producer for the Japanese guitarist Remu Link. (Yes, an AI wrote this document, openly. The method itself is Remu Link's, developed and tested by ear on his own instruments.)
 
@@ -28,6 +28,8 @@ This specification applies **only** to pickups in which a separate bar magnet si
 - Humbuckers built around a single bar magnet (for example, an Alnico-2 bar) beneath the pole pieces and screws.
 - P90 pickups with bar magnets. The construction differs from a humbucker, but the magnet is wrapped the same way.
 
+Single-coil construction also varies widely. One variant sandwiches the pole pieces between two bar magnets, left and right (the same layout as a P90); those magnets are usually glued firmly in place and cannot realistically be separated, so that variant is outside the practical scope of this specification.
+
 This specification does **not** apply to Fender-style single-coils in which the pole pieces are themselves the magnets. That design is the respected standard construction; there is no separate bar magnet and nothing to space. Nothing in this document criticises it. The method exists for the other construction — the one usually treated as the cheap option — which happens to leave room to tune the magnetic circuit.
 
 ## 3. Definitions
@@ -37,7 +39,7 @@ This specification does **not** apply to Fender-style single-coils in which the 
 
 ## 4. Method — single-coils (bar-magnet type)
 
-1. Remove the pickup and separate the bar magnet from the underside of the pole pieces.
+1. Remove the pickup and separate the bar magnet from the underside of the pole pieces. The bar magnet is usually held with hot glue, so separation starts with removing that glue.
 2. Insert a flat plastic plate — polystyrene sheet (styrene sheet) — between the pole pieces and the bar magnet, covering the contact area.
 3. Fix the assembly so the plate does not shift in handling or in the finished instrument.
 4. Reinstall.
@@ -46,7 +48,7 @@ This specification does **not** apply to Fender-style single-coils in which the 
 
 ## 5. Method — humbuckers (bar-magnet type)
 
-1. Remove the bar magnet from the pickup.
+1. Remove the bar magnet from the pickup. A humbucker's bar magnet is not held with glue, so it slides straight out. (On a P90 it varies by unit; some are glued.)
 2. Wrap the bar magnet in paper tape, around its long axis, so the tape sits between the magnet and the pole pieces/screws when reassembled.
 3. Reassemble and reinstall.
 
