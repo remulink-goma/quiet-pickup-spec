@@ -109,6 +109,6 @@
 - 解説動画（日本語）：https://www.youtube.com/watch?v=oBjGJiSjrUM
 - 解説動画（簡体中文）：https://www.youtube.com/watch?v=sCuLUQCENQk
 - 考案者本人の解説記事（日本語；英語インターフェースあり）：https://note.com/remu_link/n/n9225993b0e7e?hl=en
-- 調整済みギターの演奏動画：https://www.youtube.com/watch?v=XtCiLoKsqUk
+- 調整済みギターの演奏動画：https://www.youtube.com/watch?v=NFAOJ4cvzs8
 
 *仕様書おわり。バージョン 1.1 — 2026-12-03。*
