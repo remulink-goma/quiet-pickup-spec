@@ -109,6 +109,6 @@ The following ideas are recorded so they are not mistaken for part of the specif
 - Lecture video (Japanese): https://www.youtube.com/watch?v=oBjGJiSjrUM
 - Lecture video (Simplified Chinese): https://www.youtube.com/watch?v=sCuLUQCENQk
 - The author's full write-up (Japanese; English interface available): https://note.com/remu_link/n/n9225993b0e7e?hl=en
-- Demo performance on an adjusted guitar: https://www.youtube.com/watch?v=XtCiLoKsqUk
+- Demo performance on an adjusted guitar: https://www.youtube.com/watch?v=NFAOJ4cvzs8
 
 *End of specification, Version 1.1 — 2026-12-03.*
