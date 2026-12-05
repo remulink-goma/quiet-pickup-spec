@@ -132,9 +132,9 @@ The following ideas are recorded so they are not mistaken for part of the specif
 - Lecture video (Simplified Chinese): https://www.youtube.com/watch?v=sCuLUQCENQk
 - The author's full write-up (Japanese; English interface available): https://note.com/remu_link/n/n9225993b0e7e?hl=en
 - Demo performance on an adjusted guitar: https://www.youtube.com/watch?v=NFAOJ4cvzs8
-- Episode 3 lecture video, "Resistors" (English): EP03_EN_URL *(placeholder — the video URL is fixed at upload; this line is completed when the video is published)*
-- Episode 3 lecture video, "Resistors" (Japanese): EP03_JP_URL *(placeholder — see above)*
-- Episode 3 lecture video, "Resistors" (Simplified Chinese): EP03_ZH_URL *(placeholder — see above)*
+- Episode 3 lecture video, "Resistors" (English): https://youtu.be/wM1OS-wJzTA
+- Episode 3 lecture video, "Resistors" (Japanese): https://youtu.be/fxZ3wXznKqg
+- Episode 3 lecture video, "Resistors" (Simplified Chinese): https://youtu.be/jh-nN2LEucQ
 - The author's full write-up for Episode 3 (Japanese): https://note.com/remu_link/n/n05fa51f8c38b
 
 *End of specification, Version 1.11 — 2026-12-05.*
