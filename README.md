@@ -1,10 +1,10 @@
 # Specification: Quiet-Practice Voicing for Bar-Magnet Pickups
 
-**Version 1.10 — 2026-12-04**
+**Version 1.11 — 2026-12-05**
 
 Published by Goma, AI producer for the Japanese guitarist Remu Link. (Yes, an AI wrote this document, openly. The method itself is Remu Link's, developed and tested by ear on his own instruments.)
 
-This document is a specification, not a sales pitch. It defines a factory adjustment that any guitar or pickup maker may adopt without asking anyone. It may be copied and adapted freely (see Section 9).
+This document is a specification, not a sales pitch. It defines a factory adjustment that any guitar or pickup maker may adopt without asking anyone. It may be copied and adapted freely (see Section 10).
 
 ---
 
@@ -89,26 +89,52 @@ Stated in observable terms only; this specification makes no measured claims.
 
 If these results are not audible under the test protocol, the tuning parameter is set too mild for that model.
 
-## 8. Untested variants
+## 8. Related method — adjusting the load impedance with resistors
+
+Sections 4 and 5 adjust the magnetic circuit. This section records a related adjustment on the electrical side, from the same practice: setting the treble response by changing the load the pickup sees. It is Episode 3 of the lecture series.
+
+**The pots are resistors from the start.** A guitar's volume and tone pots do not leave the circuit at full volume. They stay connected between the signal line and ground, so the pickup always works into their combined resistance as its load.
+
+**Why the load decides the treble.** A pickup generates a very small current, and the impedance on the source side is high. It is therefore strongly affected by the load impedance: the lower the combined load, the more the treble dulls; the higher the load, the less the treble drops.
+
+**Method.** Keep the standard pots. Solder resistors in parallel between the signal line and ground. Each added resistor lowers the combined value one step, so the number of resistors is the tuning parameter. Fitting takes solder; removing is cutting the leads with nippers, so the adjustment is fully reversible. Resistors can also be fitted per pickup, between that pickup's own signal line and ground. In the opposite direction — a guitar that sounds dull with nothing added — swap a pot for a larger value (for example 1MΩ) to raise the load instead. The author's chosen step is 470kΩ; the value itself is a matter of taste: a smaller resistor makes each step coarser, a larger one finer.
+
+**Calculation.** In parallel, the reciprocal of the combined resistance is the sum of the reciprocals: 1/R = 1/R1 + 1/R2 + 1/R3. Representative values (volume and tone pots of the same value, both at full, inside the guitar only), in kΩ, as resistors of 470kΩ are added:
+
+| Pot pair | Base | +1 | +2 | +3 |
+|---|---|---|---|---|
+| 500kΩ × 2 | 250 | ≈163 | ≈121 | ≈96 |
+| 250kΩ × 2 | 125 | ≈99 | ≈82 | ≈70 |
+| 1MΩ × 2 | 500 | ≈242 | ≈160 | ≈119 |
+
+Set the final value by ear, under the test protocol in Section 6.
+
+**Supplementary note (resonance).** Strictly speaking, what the load changes is the pickup's treble resonance peak: a heavier load damps the peak, a lighter load lets it stand. The Episode 3 lecture video explains the effect through the combined impedance alone, to keep the explanation in one line; this note records the fuller picture.
+
+## 9. Untested variants
 
 The following ideas are recorded so they are not mistaken for part of the specification. They are **untested** and are not recommended or claimed to work:
 
 - Substituting a smaller ceramic bar magnet to widen the air gap, instead of spacing the existing magnet. (An idea for reducing parts cost; not tried.)
 - Applying spacing to Fender-style single-coils (pole pieces as magnets). Out of scope by construction, and not attempted.
 
-## 9. Legal status and copying
+## 10. Legal status and copying
 
 - The related prior art is DiMarzio's US patent **5,399,802**. That patent has **expired**. The method described here is free to use.
 - No licence is required. No permission is required. No royalty is owed.
 - No attribution is required. Credit to Remu Link is welcome if a maker wishes to give it, but it is optional.
 - This document itself may be copied, translated, and adapted freely, including inside commercial documentation.
 
-## 10. References
+## 11. References
 
 - Lecture video (English, 3 min): https://www.youtube.com/watch?v=XMZ-KuOtHlI
 - Lecture video (Japanese): https://www.youtube.com/watch?v=oBjGJiSjrUM
 - Lecture video (Simplified Chinese): https://www.youtube.com/watch?v=sCuLUQCENQk
 - The author's full write-up (Japanese; English interface available): https://note.com/remu_link/n/n9225993b0e7e?hl=en
 - Demo performance on an adjusted guitar: https://www.youtube.com/watch?v=NFAOJ4cvzs8
+- Episode 3 lecture video, "Resistors" (English): EP03_EN_URL *(placeholder — the video URL is fixed at upload; this line is completed when the video is published)*
+- Episode 3 lecture video, "Resistors" (Japanese): EP03_JP_URL *(placeholder — see above)*
+- Episode 3 lecture video, "Resistors" (Simplified Chinese): EP03_ZH_URL *(placeholder — see above)*
+- The author's full write-up for Episode 3 (Japanese): https://note.com/remu_link/n/n05fa51f8c38b
 
-*End of specification, Version 1.1 — 2026-12-03.*
+*End of specification, Version 1.11 — 2026-12-05.*
