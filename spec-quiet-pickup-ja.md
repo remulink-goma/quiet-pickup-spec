@@ -132,9 +132,9 @@
 - 解説動画（簡体中文）：https://www.youtube.com/watch?v=sCuLUQCENQk
 - 考案者本人の解説記事（日本語；英語インターフェースあり）：https://note.com/remu_link/n/n9225993b0e7e?hl=en
 - 調整済みギターの演奏動画：https://www.youtube.com/watch?v=NFAOJ4cvzs8
-- 講座動画 第3回「抵抗器」（日本語）：EP03_JP_URL ※プレースホルダ——動画URLはアップロード時に確定するので、公開時にこの行を実URLに差し替える
-- 講座動画 第3回「抵抗器」（英語）：EP03_EN_URL ※同上
-- 講座動画 第3回「抵抗器」（簡体中文）：EP03_ZH_URL ※同上
+- 講座動画 第3回「抵抗器」（日本語）：https://youtu.be/fxZ3wXznKqg
+- 講座動画 第3回「抵抗器」（英語）：https://youtu.be/wM1OS-wJzTA
+- 講座動画 第3回「抵抗器」（簡体中文）：https://youtu.be/jh-nN2LEucQ
 - 第3回の考案者本人の解説記事：https://note.com/remu_link/n/n05fa51f8c38b
 
 *仕様書おわり。バージョン 1.11 — 2026-12-05。*
